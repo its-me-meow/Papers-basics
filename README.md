@@ -1,21 +1,29 @@
-# 📚 Papers Basics: Research Roadmap
+# 🌳 Research Paper Tree: Edge AI & UAV Optimization
 
-This repository is dedicated to building a foundational knowledge base for research through a systematic **"Paper Tree"** approach. It contains curated lists and summaries of essential papers across various domains.
+This repository manages a systematic **"Paper Tree"** for foundational knowledge in Edge AI, Task Offloading, and Model Splitting, specifically tailored for **UAV-enabled Mobile Edge Computing** research.
 
-## 🌳 Research Domains
+## 🗺️ Visual Roadmap (The Paper Tree)
 
-Select a branch to explore the foundational papers and technical insights:
+```mermaid
+graph TD
+    Root[<b>Papers Basics</b>] --> A(Level 1: Foundations)
+    Root --> B(Level 2: Core Mechanisms)
+    Root --> C(Level 3: Applications)
 
-- [**Edge AI**](./edgeAI/README.md): On-device intelligence, model optimization, and edge computing frameworks.
-- [**Computation Offloading**](./offloading/README.md): Strategies for task migration, latency optimization, and resource management.
-- [**Model Splitting**](./model-splitting/README.md): Deep neural network (DNN) partitioning and collaborative intelligence.
+    A --> A1[Edge AI & 6G Vision]
+    A --> A2[Edge ML Taxonomy]
 
-## 🛠 Management Strategy
+    B --> B1{Offloading & Resource}
+    B --> B2{Model Partitioning}
 
-1.  **Selection**: Prioritize highly-cited survey papers and seminal works.
-2.  **Analysis**: Extract core architectures and optimization logic.
-3.  **Synthesis**: Connect concepts to form a comprehensive "Paper Tree."
+    B1 --> B1a[UAV-MEC Strategies]
+    B1 --> B1b[Trajectory-aware Offloading]
 
----
+    C --> C1[UAV Autonomy & Vision]
+    C --> C2[Real-world IoT Deployments]
 
-_Maintained by [Suin Kim]_
+    style Root fill:#f9f,stroke:#333,stroke-width:4px
+    style A fill:#dfd,stroke:#333
+    style B fill:#ddf,stroke:#333
+    style C fill:#ffd,stroke:#333
+```

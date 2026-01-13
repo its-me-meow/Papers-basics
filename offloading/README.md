@@ -4,11 +4,11 @@ Focuses on the decision-making processes and algorithms for offloading computati
 
 ## 📋 Paper List & Progress
 
-| Status | Title (Year/Venue)                                                                         | Key Takeaway                                      |         Resources          |
-| :----: | :----------------------------------------------------------------------------------------- | :------------------------------------------------ | :------------------------: |
-|   ⏳   | **Convergence of Edge Computing and AI: A Comprehensive Survey** <br> _(2020, IEEE COMST)_ | Comprehensive taxonomy of Edge Intelligence (EI). | [Paper](URL) / [Blog](URL) |
-|   ✅   | **Neurosurgeon: Collaborative Intelligence** <br> _(2017, ASPLOS)_                         | Pioneer paper on layer-wise DNN partitioning.     | [Paper](URL) / [Blog](URL) |
-|   📅   | **Energy-Efficient Task Offloading for UAVs** <br> _(2021, IEEE TVT)_                      | Optimization for battery-constrained flight.      | [Paper](URL) / [Blog](URL) |
+| Status | Title (Year/Venue)                                                              | Key Takeaway                                                            |                             Resources                             |
+| :----: | :------------------------------------------------------------------------------ | :---------------------------------------------------------------------- | :---------------------------------------------------------------: |
+|   📅   | **UAV-enabled MEC for IoT based on AI** <br> _(2021, Drones)_                   | AI-assisted offloading frameworks considering energy/comm constraints.  |    [Paper](https://doi.org/10.3390/drones5040148) / [Blog](#)     |
+|   📅   | **A comprehensive survey on aerial MEC** <br> _(2022, Computer Communications)_ | Focuses on UAV flight/computation co-design and scheduling.             | [Paper](https://doi.org/10.1016/j.comcom.2022.05.004) / [Blog](#) |
+|   📅   | **MEC and ML in the Internet of UAVs** <br> _(2023, ACM CSUR)_                  | Maps ML techniques onto MEC problems (trajectory, resource scheduling). |       [Paper](https://doi.org/10.1145/3604933) / [Blog](#)        |
 
 > **Status Legend:** 📅 To Read | ⏳ Reading | ✅ Done
 
